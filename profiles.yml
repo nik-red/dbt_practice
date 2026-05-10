@@ -1,0 +1,19 @@
+nik_dbt_utube:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev
+      host: dbc-da2d4c3e-6f4d.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7c3a150cb109911d
+      schema: default
+      threads: 1
+      token: 
+      type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-da2d4c3e-6f4d.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7c3a150cb109911d
+      schema: default
+      threads: 1
+      token: 
+      type: databricks
+  target: dev

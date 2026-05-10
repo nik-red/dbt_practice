@@ -1,0 +1,6 @@
+customer_id,customer_name,country_code,status
+101,Arjun Reddy,IN,Active
+102,John Smith,US,Active
+103,Emma Watson,UK,Inactive
+104,Rahul Sharma,IN,Active
+105,Sophia Brown,US,Inactive
